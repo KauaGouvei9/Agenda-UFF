@@ -1,0 +1,344 @@
+/* Importando fonte */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* Variáveis de cores baseadas na UFF */
+:root {
+    --azul-uff-principal: #003d7a;
+    --azul-uff-escuro: #002855;
+    --azul-uff-claro: #0059b3;
+    --azul-uff-hover: #004d99;
+    --amarelo-uff: #ffcc00;
+    --branco: #ffffff;
+    --cinza-claro: #f5f7fa;
+    --cinza-medio: #e8ecf1;
+    --cinza-texto: #505050;
+    --sombra: rgba(0, 61, 122, 0.1);
+}
+
+/* Reset e estilos globais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: var(--cinza-claro);
+    color: var(--cinza-texto);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background: var(--azul-uff-principal);
+    box-shadow: 0 2px 10px var(--sombra);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--branco);
+    letter-spacing: 0.5px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: var(--branco);
+    font-weight: 500;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    padding: 8px 16px;
+    border-radius: 5px;
+}
+
+nav ul li a:hover {
+    background: var(--azul-uff-hover);
+    color: var(--amarelo-uff);
+}
+
+/* Container principal */
+.container {
+    flex: 1;
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+/* Seção da Agenda */
+.agenda {
+    background: var(--branco);
+    border-radius: 12px;
+    padding: 40px;
+    box-shadow: 0 4px 20px var(--sombra);
+}
+
+.agenda-header {
+    margin-bottom: 30px;
+    border-bottom: 3px solid var(--azul-uff-principal);
+    padding-bottom: 15px;
+}
+
+.agenda-header h2 {
+    font-size: 32px;
+    color: var(--azul-uff-principal);
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.agenda-header .subtitle {
+    color: var(--cinza-texto);
+    font-size: 16px;
+    font-weight: 400;
+}
+
+/* Formulário */
+.task-form {
+    background: var(--cinza-claro);
+    padding: 30px;
+    border-radius: 10px;
+    margin-bottom: 40px;
+    border-left: 4px solid var(--azul-uff-principal);
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--azul-uff-escuro);
+    font-weight: 600;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.task-form input,
+.task-form textarea {
+    width: 100%;
+    padding: 14px;
+    border: 2px solid var(--cinza-medio);
+    border-radius: 8px;
+    font-size: 16px;
+    background: var(--branco);
+    color: var(--cinza-texto);
+    transition: all 0.3s ease;
+}
+
+.task-form input:focus,
+.task-form textarea:focus {
+    outline: none;
+    border-color: var(--azul-uff-principal);
+    box-shadow: 0 0 0 3px rgba(0, 61, 122, 0.1);
+}
+
+.task-form textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+/* Botão */
+.btn-primary {
+    background: var(--azul-uff-principal);
+    color: var(--branco);
+    padding: 14px 30px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    justify-content: center;
+    width: 100%;
+}
+
+.btn-primary:hover {
+    background: var(--azul-uff-hover);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 61, 122, 0.3);
+}
+
+.btn-primary:active {
+    transform: translateY(0);
+}
+
+.btn-primary span {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+/* Seção de tarefas */
+.tasks-section {
+    margin-top: 40px;
+}
+
+.tasks-section h3 {
+    font-size: 24px;
+    color: var(--azul-uff-principal);
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.tasks {
+    display: grid;
+    gap: 20px;
+}
+
+/* Card de tarefa */
+.task {
+    background: var(--branco);
+    border: 2px solid var(--cinza-medio);
+    border-left: 5px solid var(--azul-uff-principal);
+    padding: 25px;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.task:hover {
+    transform: translateX(5px);
+    box-shadow: 0 6px 20px var(--sombra);
+    border-left-color: var(--amarelo-uff);
+}
+
+.task h3 {
+    color: var(--azul-uff-escuro);
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.task h3::before {
+    content: "📚";
+    font-size: 22px;
+}
+
+.task p {
+    color: var(--cinza-texto);
+    font-size: 15px;
+    line-height: 1.7;
+    white-space: pre-wrap;
+}
+
+/* Footer */
+footer {
+    background: var(--azul-uff-principal);
+    color: var(--branco);
+    padding: 30px 20px;
+    margin-top: auto;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.footer-container p {
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.footer-container a {
+    color: var(--amarelo-uff);
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.footer-container a:hover {
+    text-decoration: underline;
+    color: var(--branco);
+}
+
+.footer-info {
+    font-size: 12px;
+    opacity: 0.8;
+}
+
+/* Estado vazio */
+.tasks:empty::before {
+    content: "Nenhuma matéria adicionada ainda. Comece adicionando sua primeira matéria!";
+    display: block;
+    text-align: center;
+    padding: 60px 20px;
+    color: var(--cinza-texto);
+    font-size: 16px;
+    background: var(--cinza-claro);
+    border-radius: 10px;
+    border: 2px dashed var(--cinza-medio);
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .header-container {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .agenda {
+        padding: 25px 20px;
+    }
+
+    .task-form {
+        padding: 20px;
+    }
+
+    .agenda-header h2 {
+        font-size: 26px;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 20px 10px;
+    }
+
+    .agenda {
+        padding: 20px 15px;
+    }
+
+    .task-form {
+        padding: 15px;
+    }
+}
