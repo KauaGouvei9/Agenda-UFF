@@ -1,0 +1,16 @@
+{
+  "name": "compenida-uff",
+  "private": true,
+  "packageManager": "pnpm@12.26.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "check:private": "bash scripts/check-private-data.sh"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.2"
+  }
+}
