@@ -36,12 +36,15 @@ A **Agenda UFF** é uma aplicação web moderna e intuitiva para ajudar estudant
 ## 🖼️ Screenshots
 
 ### Tela Inicial
+
 ![Tela inicial da Agenda UFF mostrando formulário vazio](screenshots/desktop-home.png)
 
 ### Preenchendo uma Matéria
+
 ![Exemplo de preenchimento de matéria com cronograma](screenshots/desktop-preenchido.png)
 
 ### Lista de Matérias
+
 ![Matéria adicionada com sucesso na lista](screenshots/desktop-lista.png)
 
 ---
@@ -49,31 +52,37 @@ A **Agenda UFF** é uma aplicação web moderna e intuitiva para ajudar estudant
 ## 🚀 Como Usar
 
 ### Opção 1: Usar Online (Recomendado)
-Acesse diretamente: [agenda-uff.github.io](#) *(em breve)*
+
+Acesse diretamente: [agenda-uff.github.io](#) _(em breve)_
 
 ### Opção 2: Rodar Localmente
 
 1. **Clone o repositório**
+
 ```bash
 git clone https://github.com/KauaGouvei9/agenda-uff.git
 cd agenda-uff
 ```
 
 2. **Abra o arquivo**
+
 - Basta abrir o arquivo `index.html` no seu navegador
 - Ou use um servidor local (recomendado):
 
 **Com Python:**
+
 ```bash
 python -m http.server 8000
 ```
 
 **Com Node.js:**
+
 ```bash
 npx http-server
 ```
 
 3. **Acesse no navegador**
+
 ```
 http://localhost:8000
 ```
@@ -115,6 +124,7 @@ agenda-uff/
 Para entender como o código funciona internamente, consulte a [documentação completa](DOCUMENTACAO.md).
 
 A documentação inclui:
+
 - Explicação da arquitetura
 - Detalhes de cada classe e método
 - Conceitos de JavaScript aplicados
@@ -126,6 +136,7 @@ A documentação inclui:
 ## 🎯 Roadmap
 
 ### Versão Atual (v1.0)
+
 - [x] CRUD completo de matérias
 - [x] Busca e ordenação
 - [x] Exportar/Importar JSON
@@ -135,16 +146,19 @@ A documentação inclui:
 ### Próximas Versões
 
 #### v1.1
+
 - [ ] Modo escuro/claro
 - [ ] Categorias/tags para matérias
 - [ ] Contador de caracteres em tempo real
 
 #### v1.2
+
 - [ ] Modal para edição (substituir prompt)
 - [ ] Drag & Drop para reordenar
 - [ ] Filtros avançados
 
 #### v2.0
+
 - [ ] Backend (Node.js + Express)
 - [ ] Banco de dados (MongoDB)
 - [ ] Autenticação de usuários
